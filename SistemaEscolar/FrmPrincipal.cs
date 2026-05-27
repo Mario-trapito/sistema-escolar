@@ -21,5 +21,10 @@ namespace SistemaEscolar
         {
             MessageBox.Show("Es la pantalla principal");
         }
+
+        private void FrmPrincipal_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
