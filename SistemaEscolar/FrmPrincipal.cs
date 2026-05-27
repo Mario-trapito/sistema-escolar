@@ -16,5 +16,10 @@ namespace SistemaEscolar
         {
             InitializeComponent();
         }
+
+        private void btnBienvenido_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Es la pantalla principal");
+        }
     }
 }

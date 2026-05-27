@@ -1,0 +1,10 @@
+C:\tallergit\sistema-escolar\SistemaEscolar\bin\Debug\SistemaEscolar.exe.config
+C:\tallergit\sistema-escolar\SistemaEscolar\bin\Debug\SistemaEscolar.exe
+C:\tallergit\sistema-escolar\SistemaEscolar\bin\Debug\SistemaEscolar.pdb
+C:\tallergit\sistema-escolar\SistemaEscolar\obj\Debug\SistemaEscolar.csproj.AssemblyReference.cache
+C:\tallergit\sistema-escolar\SistemaEscolar\obj\Debug\SistemaEscolar.FrmPrincipal.resources
+C:\tallergit\sistema-escolar\SistemaEscolar\obj\Debug\SistemaEscolar.Properties.Resources.resources
+C:\tallergit\sistema-escolar\SistemaEscolar\obj\Debug\SistemaEscolar.csproj.GenerateResource.cache
+C:\tallergit\sistema-escolar\SistemaEscolar\obj\Debug\SistemaEscolar.csproj.CoreCompileInputs.cache
+C:\tallergit\sistema-escolar\SistemaEscolar\obj\Debug\SistemaEscolar.exe
+C:\tallergit\sistema-escolar\SistemaEscolar\obj\Debug\SistemaEscolar.pdb

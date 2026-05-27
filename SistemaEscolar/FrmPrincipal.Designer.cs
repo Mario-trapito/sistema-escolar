@@ -39,6 +39,7 @@
             this.btnBienvenido.TabIndex = 0;
             this.btnBienvenido.Text = "Bienvenido";
             this.btnBienvenido.UseVisualStyleBackColor = true;
+            this.btnBienvenido.Click += new System.EventHandler(this.btnBienvenido_Click);
             // 
             // FrmPrincipal
             // 
@@ -55,6 +56,7 @@
         #endregion
 
         private System.Windows.Forms.Button btnBienvenido;
+
     }
 }
 
